@@ -1,0 +1,119 @@
+body{
+    background: linear-gradient(120deg, #30300e, #56561f);
+}
+.hero{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #eef5cf; 
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    gap: 10px;
+}
+.hero h1{
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+.hero h1 span{
+    color: #e0eba4;
+}
+textarea{
+    width: 400px;
+    height: 150px;
+    padding: 10px;
+    background: #eef5cf;
+    border: none;
+    border-radius: 5px;
+    outline: 2px;
+    outline-offset: 5px;
+    transition: outline-color 0.3s ease;
+}
+textarea:focus{
+    outline: 2px solid;
+    outline-color: #e0eba4;
+
+}
+.row{
+    width: 400px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+}
+/* From Uiverse.io by PhyoTP */ 
+.button-with-icon {
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #3b2400;
+  letter-spacing: 1px;
+  padding: 0 4px;
+  text-align: center;
+  width: 60px;
+  height: 20px;
+  font-size: 8px;
+  text-transform: uppercase;
+  font-weight: normal;
+  border-radius: 3px;
+  outline: none;
+  user-select: none;
+  cursor: pointer;
+  transform: translateY(0px);
+  position: relative;
+  box-shadow:
+    inset 0 30px 30px -15px rgba(255, 255, 255, 0.1),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.3),
+    inset 0 1px 20px rgba(0, 0, 0, 0),
+    0 3px 0 #3b2400,
+    0 3px 2px rgba(0, 0, 0, 0.2),
+    0 5px 10px rgba(0, 0, 0, 0.1),
+    0 10px 20px rgba(0, 0, 0, 0.1);
+  background: #a8b92d;
+  color: white;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+  transition: 150ms all ease-in-out;
+}
+
+.button-with-icon .icon {
+  margin-right: 8px;
+  width: 12px;
+  height: 12px;
+  transition: all 0.5s ease-in-out;
+}
+
+.button-with-icon:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 16px 2px -15px rgba(0, 0, 0, 0),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.15),
+    inset 0 1px 20px rgba(0, 0, 0, 0.1),
+    0 0 0 #0f988e,
+    0 0 0 2px rgba(255, 255, 255, 0.5),
+    0 0 0 rgba(0, 0, 0, 0),
+    0 0 0 rgba(0, 0, 0, 0);
+}
+
+.button-with-icon:hover .text {
+  transform: translateX(60px);
+}
+.button-with-icon:hover .icon {
+  transform: translate(20px);
+}
+
+.text {
+  transition: all 0.5s ease-in-out;
+}
+select{
+    flex:1; 
+    color:#eef5cf; 
+    background: #2b2c24;
+    border: none;
+    padding: 0 5px;
+    height: 20px;
+    border-radius: 5px;
+    outline: 2px;
+    width: 150px;
+    overflow: hidden;
+}
